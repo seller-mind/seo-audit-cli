@@ -1,0 +1,37 @@
+{
+  "name": "seo-audit-cli",
+  "version": "1.0.0",
+  "description": "A Node.js CLI tool to analyze SEO status of any URL",
+  "main": "src/index.js",
+  "bin": {
+    "seo-audit": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "seo",
+    "audit",
+    "cli",
+    "meta-tags",
+    "open-graph",
+    "structured-data",
+    "sitemap",
+    "robots",
+    "web-performance",
+    "seo-checker",
+    "seo-analyzer"
+  ],
+  "author": "SellerMind",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seller-mind/seo-audit-cli.git"
+  },
+  "homepage": "https://github.com/seller-mind/seo-audit-cli#readme",
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
